@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Dataset images are stored locally and are not tracked
+datasets/val2014-resised/*
+!datasets/val2014-resised/.gitkeep
+
+# OS files
+.DS_Store
