@@ -1,1 +1,18 @@
-# Add the Python dependencies used by the notebooks here.
+# Shared dependencies for the VQA notebooks
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+spacy
+timm
+torch
+torchvision
+transformers
+
+# Used by the LLaVA notebook for model loading and 4-bit quantization
+accelerate>=1.2.1
+bitsandbytes>=0.46.1
+
+# spaCy language model (install separately after this file):
+# python -m spacy download en_core_web_sm
